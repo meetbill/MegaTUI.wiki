@@ -22,7 +22,7 @@
 ```
 ### 获取物理磁盘信息
 ```
->>> cli.adapters()
+>>> cli.physicaldrives()
 等同于
 /opt/MegaRAID/MegaCli/MegaCli64 -PDList -aAll
 ```
