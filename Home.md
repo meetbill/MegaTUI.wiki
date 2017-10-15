@@ -1,9 +1,10 @@
-Welcome to the megacli_tui wiki!
+## megacli 终端界面管理工具
 
-[megalib](https://github.com/BillWang139967/megacli_tui/wiki/megalib)
+* Megacli 工具-----------[megacli](https://github.com/BillWang139967/megacli_tui/wiki/megacli)
+  * [ldinfo](https://github.com/BillWang139967/megacli_tui/wiki/ldinfo)
+  * [pdinfo](https://github.com/BillWang139967/megacli_tui/wiki/pdinfo)
+* Megacli python 库------[megalib](https://github.com/BillWang139967/megacli_tui/wiki/megalib)
 
-## megacli使用
 
-[ldinfo](https://github.com/BillWang139967/megacli_tui/wiki/ldinfo)
 
-[pdinfo](https://github.com/BillWang139967/megacli_tui/wiki/pdinfo)
+
