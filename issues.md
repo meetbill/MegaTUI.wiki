@@ -1,7 +1,67 @@
 ## issues
 
 ## raid 卡有 CacheCade 时，程序需要处理下
+### 只输出虚拟磁盘时
+```
+[root@localhost mymegacli]# /opt/MegaRAID/MegaCli/MegaCli64 -LDInfo -Lall -aALL -nolog
+                                     
 
+Adapter 0 -- Virtual Drive Information:
+CacheCade Virtual Drive: 0 (Target Id: 0)
+Virtual Drive Type    : CacheCade 
+Name          : 
+RAID Level        : Primary-1, Secondary-0
+State             : Optimal
+Size          : 44.062 GB
+Target Id of the Associated LDs : None
+Default Cache Policy  : WriteBack, ReadAheadNone, Direct, No Write Cache if Bad BBU
+Current Cache Policy  : WriteBack, ReadAheadNone, Direct, No Write Cache if Bad BBU
+
+
+Virtual Drive: 1 (Target Id: 1)
+Name                :
+RAID Level          : Primary-0, Secondary-0, RAID Level Qualifier-0
+Size                : 3.637 TB
+Sector Size         : 512
+Parity Size         : 0
+State               : Optimal
+Strip Size          : 256 KB
+Number Of Drives    : 1
+Span Depth          : 1
+Default Cache Policy: WriteBack, ReadAhead, Direct, Write Cache OK if Bad BBU
+Current Cache Policy: WriteBack, ReadAhead, Direct, Write Cache OK if Bad BBU
+Default Access Policy: Read/Write
+Current Access Policy: Read/Write
+Disk Cache Policy   : Disk's Default
+Encryption Type     : None
+Is VD Cached: No
+
+
+Virtual Drive: 2 (Target Id: 2)
+Name                :
+RAID Level          : Primary-0, Secondary-0, RAID Level Qualifier-0
+Size                : 3.637 TB
+Sector Size         : 512
+Parity Size         : 0
+State               : Optimal
+Strip Size          : 256 KB
+Number Of Drives    : 1
+Span Depth          : 1
+Default Cache Policy: WriteBack, ReadAhead, Direct, Write Cache OK if Bad BBU
+Current Cache Policy: WriteBack, ReadAhead, Direct, Write Cache OK if Bad BBU
+Default Access Policy: Read/Write
+Current Access Policy: Read/Write
+Disk Cache Policy   : Disk's Default
+Encryption Type     : None
+Is VD Cached: No
+
+
+
+Exit Code: 0x00
+```
+### 虚拟磁盘信息和物理硬盘信息一起输出时
+
+ /opt/MegaRAID/MegaCli/MegaCli64 -LdPdInfo -aALL
 ```
 Adapter #0
 
