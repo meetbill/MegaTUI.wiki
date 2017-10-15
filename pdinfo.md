@@ -1,8 +1,8 @@
 1.查看所有物理磁盘信息
 ```
-MegaCli -PDList -aALL
+/opt/MegaRAID/MegaCli/MegaCli64 -PDList -aALL
 
-# MegaCli -PDList -aALL
+#/opt/MegaRAID/MegaCli/MegaCli64 -PDList -aALL
 Adapter #0
 Enclosure Number: 1 
 Slot Number: 5 
