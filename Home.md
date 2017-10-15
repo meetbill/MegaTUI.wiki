@@ -3,6 +3,7 @@
 * Megacli 工具-----------[megacli](https://github.com/BillWang139967/megacli_tui/wiki/megacli)
   * [ldinfo](https://github.com/BillWang139967/megacli_tui/wiki/ldinfo)
   * [pdinfo](https://github.com/BillWang139967/megacli_tui/wiki/pdinfo)
+  * [在线创建和删除 raid0](https://github.com/BillWang139967/megacli_tui/wiki/megacli_create_del_raid0)
 * Megacli python 库------[megalib](https://github.com/BillWang139967/megacli_tui/wiki/megalib)
 * megacli_tui 工具🔨-----[megacli_tui](https://github.com/BillWang139967/megacli_tui/wiki/megacli_tui)
 
