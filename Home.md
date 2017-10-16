@@ -2,6 +2,7 @@
 
 * Megacli 工具-----------[megacli](https://github.com/BillWang139967/megacli_tui/wiki/megacli)
   * [megacli 帮助信息](https://github.com/BillWang139967/megacli_tui/wiki/megacli_help)
+  * [查看 BBU 状态](https://github.com/BillWang139967/megacli_tui/wiki/megacli_bbu)
   * [ldinfo](https://github.com/BillWang139967/megacli_tui/wiki/ldinfo)
   * [pdinfo](https://github.com/BillWang139967/megacli_tui/wiki/pdinfo)
   * [在线创建和删除 raid0](https://github.com/BillWang139967/megacli_tui/wiki/megacli_create_del_raid0)
