@@ -77,20 +77,36 @@ Exit Code: 0x00
 ```
 
 ### 2.1 创建 Raid0
+#### 有 BBU(备用电池时)
 ```
-#/opt/MegaRAID/MegaCli/MegaCli64 -CfgLdAdd -r0[8:15] WB RA Direct CachedBadBBU -strpsz256 -a0 -Nolog
+#/opt/MegaRAID/MegaCli/MegaCli64 -CfgLdAdd -r0[8:15] WB RA Direct NoCachedBadBBU -strpsz256 -a0 -Nolog
+```
+#### 没有BBU(备用电池时)
+```
+#/opt/MegaRAID/MegaCli/MegaCli64 -CfgLdAdd -r0[8:15] WT RA Direct NoCachedBadBBU -strpsz256 -a0 -Nolog
 ```
 参数 [WT|WB] [NORA|RA|ADRA] [Direct|Cached] [CachedBadBBU|NoCachedBadBBU]
 
-* [WT|WB]
-  * WB---WriteBack：进行写操作时，将数据写入RAID卡缓存，并直接返回，RAID卡控制器将在系统负载低或者Cache满了的情况下把数据写 入 硬盘。该设置会大大提升RAID卡写性能，绝大多数的情况下会降低系统IO负载。 数据的可靠性由BBU(Battery Backup Unit)电池 进行保证
-  * WT---WriteThrough: 数据写操作不使用缓存，数据直接写入磁盘。RAID卡写性能下降，在大多数情况下该设置会造成系统IO负载上升; 
-//个别IBM机器会有此异常，需要注意,如果发现配置此参数，就为要么没电池，要么配置错误,作为异常参数
+第一部分[WT|WB]：
 
-* [NORA|RA|ADRA] 
-  * NORA---ReadAheadNone: 不开启预读。这是默认的设置
-  * RA-----ReadAhead: 在读操作时，预先把后面顺序的数据加载入Cache，在顺序读取时，能提高性能，相反会降低随机读的性能。
-  * ADRA---ReadAdaptive: 自适应预读，当Cache memory和IO空闲时，采取顺序预读，平衡了连续读性能及随机读的性能，需要消耗一定的计算能力。
+* WriteBack:写缓存策略
+* WriteThrough:直接写入磁盘，不使用RAID卡缓存。
+
+第二部分[NORA|RA|ADRA]：
+
+* ReadAheadNone:不开启预读
+* ReadAhead:开启预读，在读操作的时候，预先把后面顺序的数据载入raid卡缓存，在顺序读的环境中能提供很好的性能，但是在随机读的环境中反而降低读的性能（适合文件系统，不适合数据库系统）
+* ReadAdaptive:自适应预读，在缓存和I/O空闲时选择预读，默认策略。
+
+第三部分[Direct|Cached]：
+
+* Direct:读操作不缓存到RAID卡缓存。【默认配置】
+* Cached:读操作缓存到RAID卡缓存。
+
+第四部分：如果BBU(电池)出现问题是否启用Write Cache [CachedBadBBU|NoCachedBadBBU]
+
+* No Write Cache if Bad BBU:如果BBU出现问题不使用Write Cache，从WriteBack自动切换到WriteThrough，默认配置。
+* Write Cache OK if Bad BBU: 如果BBU出现问题仍启用Write Cache,这种配置是非常不安全的，除非是有UPS或者双电源的情况下。
 
 ## 3 删除 raid0
 
