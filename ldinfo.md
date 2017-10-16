@@ -46,7 +46,7 @@ Current Cache Policy: WriteThrough, ReadAheadNone, Direct, No Write Cache if Bad
 第一部分：
 
 * WriteBack:写缓存策略
-* WriteThrough:直接写入磁盘，不适用RAID卡缓存。
+* WriteThrough:直接写入磁盘，不使用RAID卡缓存。
 
 第二部分：
 
