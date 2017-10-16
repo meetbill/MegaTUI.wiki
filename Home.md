@@ -6,6 +6,7 @@
   * 逻辑磁盘组管理
     * [显示所有逻辑磁盘组信息 ldinfo](https://github.com/BillWang139967/megacli_tui/wiki/ldinfo)
     * [在线创建和删除 raid0](https://github.com/BillWang139967/megacli_tui/wiki/megacli_create_del_raid0)
+    * [更改磁盘组策略](https://github.com/BillWang139967/megacli_tui/wiki/megacli_LDSetProp)
   * 物理磁盘管理
     * [pdinfo](https://github.com/BillWang139967/megacli_tui/wiki/pdinfo)
 
