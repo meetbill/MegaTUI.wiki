@@ -3,9 +3,12 @@
 * Megacli 工具-----------[megacli](https://github.com/BillWang139967/megacli_tui/wiki/megacli)
   * [megacli 帮助信息](https://github.com/BillWang139967/megacli_tui/wiki/megacli_help)
   * [查看 BBU 状态](https://github.com/BillWang139967/megacli_tui/wiki/megacli_bbu)
-  * [显示所有逻辑磁盘组信息 ldinfo](https://github.com/BillWang139967/megacli_tui/wiki/ldinfo)
-  * [pdinfo](https://github.com/BillWang139967/megacli_tui/wiki/pdinfo)
-  * [在线创建和删除 raid0](https://github.com/BillWang139967/megacli_tui/wiki/megacli_create_del_raid0)
+  * 逻辑磁盘组管理
+    * [显示所有逻辑磁盘组信息 ldinfo](https://github.com/BillWang139967/megacli_tui/wiki/ldinfo)
+    * [在线创建和删除 raid0](https://github.com/BillWang139967/megacli_tui/wiki/megacli_create_del_raid0)
+  * 物理磁盘管理
+    * [pdinfo](https://github.com/BillWang139967/megacli_tui/wiki/pdinfo)
+
 * Megacli python 库------[megalib](https://github.com/BillWang139967/megacli_tui/wiki/megalib)
 * megacli_tui 工具🔨-----[megacli_tui](https://github.com/BillWang139967/megacli_tui/wiki/megacli_tui)
 
