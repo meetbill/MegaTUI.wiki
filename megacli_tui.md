@@ -9,7 +9,9 @@
 > * centos6/7
 > * suse
 ### 1.2 支持 raid 卡(已测试)
-> * nytro megaraid8100-4i
+> * nytro megaraid 8100-4i
+> * avago megaraid sas 9361-8i
+> * perc h330 mini
 
 ## 2 使用
 ### 2.1 下载
