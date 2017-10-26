@@ -1,5 +1,6 @@
 ## megacli 终端界面管理工具
-
+* megacli_tui 工具🔨-----[megacli_tui](https://github.com/BillWang139967/megacli_tui/wiki/megacli_tui)
+## 相关内容
 * Megacli 工具-----------[megacli](https://github.com/BillWang139967/megacli_tui/wiki/megacli)
   * [megacli 帮助信息](https://github.com/BillWang139967/megacli_tui/wiki/megacli_help)
   * [查看 BBU 状态](https://github.com/BillWang139967/megacli_tui/wiki/megacli_bbu)
@@ -11,7 +12,6 @@
     * [pdinfo](https://github.com/BillWang139967/megacli_tui/wiki/pdinfo)
 
 * Megacli python 库------[megalib](https://github.com/BillWang139967/megacli_tui/wiki/megalib)
-* megacli_tui 工具🔨-----[megacli_tui](https://github.com/BillWang139967/megacli_tui/wiki/megacli_tui)
 
 
 
