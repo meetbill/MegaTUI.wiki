@@ -6,7 +6,7 @@
 #/opt/MegaRAID/MegaCli/MegaCli64 -PDList -aALL -nolog
 Enclosure Device ID: 252    <<<<背板 ID
 Slot Number: 5              <<<<槽位 ID
-Drive's position: DiskGroup: 0, Span: 0, Arm: 4
+Drive's position: DiskGroup: 0, Span: 0, Arm: 4 <<<对应逻辑磁盘 ID
 Enclosure position: N/A
 Device Id: 13
 WWN: 50000397cb7029d0
