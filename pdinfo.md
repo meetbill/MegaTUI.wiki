@@ -1,7 +1,8 @@
-1.查看所有物理磁盘信息
-```
-/opt/MegaRAID/MegaCli/MegaCli64 -PDList -aALL -nolog
+## 1 查看所有物理磁盘信息
+以下输出的是单块硬盘的信息
 
+/opt/MegaRAID/MegaCli/MegaCli64 -PDList -aALL -nolog
+```
 #/opt/MegaRAID/MegaCli/MegaCli64 -PDList -aALL -nolog
 Enclosure Device ID: 252    <<<<背板 ID
 Slot Number: 5              <<<<槽位 ID
