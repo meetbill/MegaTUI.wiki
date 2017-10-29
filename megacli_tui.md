@@ -1,4 +1,15 @@
 ## megacli_tui 工具
+<!-- vim-markdown-toc GFM -->
+* [1 说明](#1-说明)
+    * [1.1 支持系统(已测试)](#11-支持系统已测试)
+    * [1.2 支持 raid 卡(已测试)](#12-支持-raid-卡已测试)
+* [2 使用](#2-使用)
+    * [2.1 下载](#21-下载)
+    * [2.2 使用](#22-使用)
+        * [2.2.1 查询物理硬盘信息](#221-查询物理硬盘信息)
+* [3 python 库](#3-python-库)
+
+<!-- vim-markdown-toc -->
 
 ## 1 说明
 
@@ -57,3 +68,6 @@
 └────────────────────┘                                                                                                                                                                                                                                                        
                                 
 ```
+## 3 python 库
+
+* Megacli python 库-------------------[megalib](https://github.com/BillWang139967/megacli_tui/wiki/megalib)
