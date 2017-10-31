@@ -12,6 +12,8 @@
     * [更改逻辑磁盘组 LD 策略](https://github.com/BillWang139967/megacli_tui/wiki/megacli_LDSetProp)
   * 物理磁盘管理
     * [pdinfo](https://github.com/BillWang139967/megacli_tui/wiki/pdinfo)
+  * 关闭蜂鸣
+    * [AlarmSilence](https://github.com/BillWang139967/megacli_tui/wiki/AlarmSilence)
 * webbios 管理 raid(需要重启)---------[简介](https://github.com/BillWang139967/megacli_tui/wiki/webbios_raid)
 
 
