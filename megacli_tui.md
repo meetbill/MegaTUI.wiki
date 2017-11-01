@@ -30,9 +30,6 @@
 #curl -o megatui.zip https://codeload.github.com/BillWang139967/megacli_tui/zip/master
 #unzip megatui.zip
 #cd megacli_tui-master
-#cd tools
-#rpm -ivh MegaCli-8.07.14-1.noarch.rpm
-#cd ..
 #bash start.sh
 ```
 ### 2.2 使用
