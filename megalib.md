@@ -5,6 +5,7 @@
     * [1.2 获取 adapter 信息](#12-获取-adapter-信息)
     * [1.3 获取逻辑组信息](#13-获取逻辑组信息)
     * [1.4 获取物理磁盘信息](#14-获取物理磁盘信息)
+    * [1.5 获取磁盘 rebuild 信息](#15-获取磁盘-rebuild-信息)
 * [2 常用输出项说明](#2-常用输出项说明)
     * [2.1 物理磁盘输出项](#21-物理磁盘输出项)
     * [2.2 逻辑磁盘输出项](#22-逻辑磁盘输出项)
@@ -36,6 +37,13 @@
 >>>cli.physicaldrives()
 等同于
 /opt/MegaRAID/MegaCli/MegaCli64 -PDList -aAll
+```
+### 1.5 获取磁盘 rebuild 信息
+```
+>>>cli.get_rebuild_process("252:6",1)
+u'device(encl-252 slot-6) is not in rebuild process'
+等同于
+MegaCli -pdrbld -showprog -physdrv[252:6] -a1
 ```
 ## 2 常用输出项说明
 
