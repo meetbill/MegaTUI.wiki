@@ -1,7 +1,7 @@
 ## 🐇 MegaTui --- MegaCli 终端界面管理工具
 ## 1 使用(Usage)
-> *  [🔨 MegaTui 中文手册](https://github.com/BillWang139967/megacli_tui/wiki/megacli_tui)
-> *  [🔨 MegaTui english manual](https://github.com/BillWang139967/megacli_tui/wiki/megacli_tui_en)
+> *  [🔨 MegaTui 中文手册](https://github.com/BillWang139967/megacli_tui/wiki/megatui)
+> *  [🔨 MegaTui english manual](https://github.com/BillWang139967/megacli_tui/wiki/megatui_en)
 ## 2 附录
 ### 2.1 相关管理 RAID 工具
 * Megacli 工具(终端命令行管理)-----------[MegaCli](https://github.com/BillWang139967/megacli_tui/wiki/megacli)
